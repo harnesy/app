@@ -4,15 +4,15 @@
 
 You run Claude Code, Codex and OpenCode. Each one has its own window, its own memory and its own idea of what you asked. You carry answers from one to the other and re-explain the task every time a context window fills up.
 
-harnsy connects them into one team with roles. You talk to one lead agent; it hands out tasks to the roles it needs, and the team's questions and finished work come back to you.
+harnsy connects them into one team with roles. You talk to one lead agent; it hands out tasks to the roles it needs, and the team's questions and finished work come back to you. [How agent teams work](https://harnsy.dev/agent-teams-claude-code-codex).
 
 Your harnesses, settings, skills and subscriptions stay as they are. harnsy runs on your machine.
 
-→ **[harnsy.dev](https://harnsy.dev/?utm_source=github&utm_medium=readme)**
+→ **[harnsy.dev](https://harnsy.dev/)** · **[Get started](https://harnsy.dev/getting-started)**
 
 [![Watch it work: harnsy in 55 seconds](https://harnsy.dev/video/watch-it-work-poster.webp)](https://harnsy.dev/video/watch-it-work.mp4)
 
-[Watch it work · 55 s](https://harnsy.dev/?utm_source=github&utm_medium=readme#watch) (sample data)
+[Watch it work · 55 s](https://harnsy.dev/#watch) (sample data)
 
 ## What you get
 
@@ -51,7 +51,7 @@ irm https://harnsy.dev/install.ps1 | iex
 
 The installer shows every change to your settings files and asks before each one. `harnsy uninstall` removes what the installer added and keeps your data. To upgrade, run the same command again.
 
-You need at least one harness installed and signed in: Claude Code, Codex or OpenCode. To have harnsy open agents for you, you need tmux on Linux and macOS, or on Windows 10 version 1809 and later harnsy's own terminal host (0.8.0 and later). Without a terminal, messages, teams and the dashboard still work. Details: [harnsy.dev/install](https://harnsy.dev/install?utm_source=github&utm_medium=readme).
+You need at least one harness installed and signed in: Claude Code, Codex or OpenCode. To have harnsy open agents for you, you need tmux on Linux and macOS, or on Windows 10 version 1809 and later harnsy's own terminal host (0.8.0 and later). Without a terminal, messages, teams and the dashboard still work. Install and your first team, step by step: [Getting started](https://harnsy.dev/getting-started).
 
 ## harnsy and harnsy Max
 
@@ -62,7 +62,14 @@ harnsy runs one project with up to 10 agents at once on one machine. A harnsy Ma
 - several Claude, Codex and OpenCode subscriptions as connections, with each agent started on the one you pick;
 - Usage: the limits of each subscription and your spend by project, team, role or agent.
 
-Feature by feature: [harnsy.dev/features](https://harnsy.dev/features?utm_source=github&utm_medium=readme).
+Feature by feature: [harnsy.dev/features](https://harnsy.dev/features).
+
+## Guides
+
+- [A small marketing team that drafts your week](https://harnsy.dev/blog/ai-marketing-agent-claude-code)
+- [A week of social media post drafts every Monday](https://harnsy.dev/blog/social-media-content-calendar-weekly-drafts)
+- [A weekly report on competitors' new products and prices](https://harnsy.dev/blog/competitor-monitoring-small-business-weekly-report)
+- [Your lead's questions, approvals and the weekly result in Telegram](https://harnsy.dev/blog/claude-code-telegram-agents-approvals)
 
 ## What harnsy is not
 
@@ -76,6 +83,6 @@ Feature by feature: [harnsy.dev/features](https://harnsy.dev/features?utm_source
 This repository holds the releases of harnsy.
 
 - [Releases](https://github.com/harnesy/app/releases): archives for Linux, macOS and Windows (amd64 and arm64) with `SHA256SUMS`. The installers above download the latest release and check it against those checksums.
-- [What's new](https://harnsy.dev/whats-new?utm_source=github&utm_medium=readme): what each release changed.
+- [What's new](https://harnsy.dev/whats-new): what each release changed.
 - [Discussions](https://github.com/harnesy/app/discussions): questions, ideas, what you built.
 - The source code is not published here.
