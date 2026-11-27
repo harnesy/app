@@ -55,9 +55,9 @@ You need at least one harness installed and signed in: Claude Code, Codex or Ope
 
 ## harnsy and harnsy Max
 
-harnsy runs one project with up to 10 agents at once on one machine. A harnsy Max key turns on, in the same build:
+harnsy is free for one organization, two projects and one computer, with no limit on agents. A harnsy Max key turns on, in the same build:
 
-- more projects and agents at once, as your key allows;
+- more projects and organizations, as your key allows;
 - other machines joined as one team: a local agent asks an agent on a server for a report. Messages go over harnsy's bus, not over ssh;
 - several Claude, Codex and OpenCode subscriptions as connections, with each agent started on the one you pick;
 - Usage: the limits of each subscription and your spend by project, team, role or agent.
