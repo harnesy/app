@@ -8,7 +8,7 @@ harnsy connects them into one team with roles. You talk to one lead agent; it ha
 
 Your harnesses, settings, skills and subscriptions stay as they are. harnsy runs on your machine.
 
-→ **[harnsy.dev](https://harnsy.dev/)** · **[Get started](https://harnsy.dev/getting-started)**
+→ **[harnsy.dev](https://harnsy.dev/)** · **[Get started](https://harnsy.dev/getting-started)** · **[Guides](https://harnsy.dev/guides)**
 
 [![Watch it work: harnsy in 55 seconds](https://harnsy.dev/video/watch-it-work-poster.webp)](https://harnsy.dev/video/watch-it-work.mp4)
 
@@ -65,6 +65,8 @@ harnsy is free for one organization, two projects and one computer, with no limi
 Feature by feature: [harnsy.dev/features](https://harnsy.dev/features).
 
 ## Guides
+
+All guides: [harnsy.dev/guides](https://harnsy.dev/guides).
 
 - [A small marketing team that drafts your week](https://harnsy.dev/blog/ai-marketing-agent-claude-code)
 - [A week of social media post drafts every Monday](https://harnsy.dev/blog/social-media-content-calendar-weekly-drafts)
