@@ -1,5 +1,16 @@
 # harnsy
 
+<p>
+  <a href="https://harnsy.dev/">
+    <picture>
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset=".github/header-phone-dark.svg">
+      <source media="(max-width: 600px)" srcset=".github/header-phone-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset=".github/header-dark.svg">
+      <img src=".github/header-light.svg" width="100%" alt="harnsy: Describe what you need. Get finished work back.">
+    </picture>
+  </a>
+</p>
+
 **Your coding agents, working as one team.**
 
 You run Claude Code, Codex, OpenCode, Pi or Google Antigravity. harnsy turns your agents into a team you can manage: each agent has a job, work moves as tasks, and you step in when your decision is needed.
@@ -15,6 +26,15 @@ Your harnesses, settings, skills and subscriptions stay as they are. harnsy runs
 ▶ [Watch harnsy in 55 seconds](https://youtu.be/x_fgNYm_mAw)
 
 ## New in 0.12
+
+<p>
+  <a href="https://github.com/harnesy/app/releases/tag/v0.12.0">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset=".github/new-dark.svg">
+      <img src=".github/new-light.svg" width="100%" alt="New in 0.12: ready-made packs and the Vault.">
+    </picture>
+  </a>
+</p>
 
 - **Ready-made packs.** One pack sets up a whole job: the agents, their instructions and the schedule. Install it from a file or from the catalog in harnsy.
 - **The Vault.** Passwords, keys and cards in one place. Agents use them without ever seeing the value.
@@ -39,6 +59,15 @@ Your harnesses, settings, skills and subscriptions stay as they are. harnsy runs
 The dashboard runs at `http://127.0.0.1:7788`, on your machine only.
 
 ## Install
+
+<p>
+  <a href="https://github.com/harnesy/app/releases/latest">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset=".github/install-dark.svg">
+      <img src=".github/install-light.svg" width="100%" alt="Install harnsy from one file or with one command.">
+    </picture>
+  </a>
+</p>
 
 **Windows or Mac:** download one file from the [latest release](https://github.com/harnesy/app/releases/latest) and open it.
 
@@ -70,6 +99,15 @@ The installer command shows every change to your settings files and asks before 
 You need at least one of these installed and signed in: Claude Code, Codex, OpenCode, Pi or Google Antigravity. If you have none, harnsy offers to install one. Your first team, step by step: [Getting started](https://harnsy.dev/getting-started).
 
 ## harnsy and harnsy Max
+
+<p>
+  <a href="https://harnsy.dev/features">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset=".github/max-dark.svg">
+      <img src=".github/max-light.svg" width="100%" alt="Start free. harnsy Max adds more.">
+    </picture>
+  </a>
+</p>
 
 harnsy is free for one organization, two projects and one computer, with no limit on agents. It includes tasks, the Vault, backups and one installed pack. A harnsy Max key turns on, in the same build:
 
