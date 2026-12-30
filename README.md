@@ -23,7 +23,7 @@ Your harnesses, settings, skills and subscriptions stay as they are. harnsy runs
 - **Your client answers from a link** (harnsy Max). They approve or return the work without an account.
 - **One-file installers** for Windows and Mac.
 
-Everything in this release: [release notes](https://github.com/harnesy/app/releases/tag/v0.12.0).
+▶ [Watch the overview of 0.12, 5:45](https://youtu.be/7RUNLUf1xK0) · Everything in this release: [release notes](https://github.com/harnesy/app/releases/tag/v0.12.0)
 
 ## What you get
 
