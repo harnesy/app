@@ -1,27 +1,36 @@
 # harnsy
 
-**Stop pasting replies between your agents.**
+**Your coding agents, working as one team.**
 
-You run Claude Code, Codex and OpenCode. Each one has its own window, its own memory and its own idea of what you asked. You carry answers from one to the other and re-explain the task every time a context window fills up.
+You run Claude Code, Codex, OpenCode, Pi or Google Antigravity. harnsy turns your agents into a team you can manage: each agent has a job, work moves as tasks, and you step in when your decision is needed.
 
-harnsy connects them into one team with roles. You talk to one lead agent; it hands out tasks to the roles it needs, and the team's questions and finished work come back to you. [How agent teams work](https://harnsy.dev/agent-teams-claude-code-codex).
+You talk to one lead agent; it hands out tasks to the roles it needs, and the team's questions and finished work come back to you. [How agent teams work](https://harnsy.dev/agent-teams-claude-code-codex).
 
 Your harnesses, settings, skills and subscriptions stay as they are. harnsy runs on your machine.
 
 → **[harnsy.dev](https://harnsy.dev/)** · **[Get started](https://harnsy.dev/getting-started)** · **[Guides](https://harnsy.dev/guides)**
 
-[![Watch it work: harnsy in 55 seconds](https://harnsy.dev/video/watch-it-work-poster.webp)](https://harnsy.dev/video/watch-it-work.mp4)
+▶ [Watch harnsy in 55 seconds](https://youtu.be/x_fgNYm_mAw)
 
-[Watch it work · 55 s](https://harnsy.dev/#watch) (sample data)
+## New in 0.12
+
+- **Ready-made packs.** One pack sets up a whole job: the agents, their instructions and the schedule. Install it from a file or from the catalog in harnsy.
+- **The Vault.** Passwords, keys and cards in one place. Agents use them without ever seeing the value.
+- **The Assistant does it for you.** It sees the page you are on, makes changes for you and lets you put them back.
+- **Brand book** (harnsy Max). Your logo, colors and fonts in one book your agents follow.
+- **Your client answers from a link** (harnsy Max). They approve or return the work without an account.
+- **One-file installers** for Windows and Mac.
+
+Everything in this release: [release notes](https://github.com/harnesy/app/releases/tag/v0.12.0).
 
 ## What you get
 
-- **Messages land in the running session.** Agents in different harnesses write to each other directly, through each harness's own mechanism. No local agent polls an inbox, and you stop copying answers between windows.
+- **Messages land in the running session.** Agents in different programs write to each other directly, straight into the running session.
 - **Roles with a written job.** Each agent holds one role (lead, analyst, developer, tester…) and reads its versioned role document when it starts.
 - **Work outlives a context window.** When an agent's context fills up, it writes a handover note and a fresh agent takes the same role.
 - **Tasks on a board.** The lead turns your request into tasks for each role, with subtasks, checklists and attached proof. You accept a result or return it.
 - **Answers from the dashboard.** When an agent stops on a question or a permission request, the dashboard shows it with its options, and one click answers it in the agent's session.
-- **Terminals.** Every agent runs in a terminal tab of its own (tmux on Linux and macOS, harnsy's own terminal on Windows); watch and type into any of them from the dashboard, and reopen the team after a reboot.
+- **Terminals.** Every agent runs in a terminal of its own (tmux or harnsy's own); watch and type into any of them from the dashboard, and reopen the team after a reboot.
 - **Changes.** Every git worktree the agents work in, with its branch, task, agent, files and full diff. When two worktrees touch the same file, Home warns you and the leads concerned are told.
 - **The right model for the job.** Let Codex review what Claude wrote. Send mechanical work to a local or cheaper model you have set up in OpenCode.
 
@@ -29,13 +38,18 @@ The dashboard runs at `http://127.0.0.1:7788`, on your machine only.
 
 ## Install
 
-Tell your agent:
+**Windows or Mac:** download one file from the [latest release](https://github.com/harnesy/app/releases/latest) and open it.
+
+- Windows: `harnsy-setup-<version>-windows.exe`
+- Mac, Apple silicon or Intel: `harnsy-<version>-macos.pkg`
+
+**Or** tell your agent:
 
 ```text
 Install harnsy following https://harnsy.dev/llms.txt
 ```
 
-Or run one command yourself.
+Or run one command yourself, on any system.
 
 Linux and macOS:
 
@@ -49,18 +63,22 @@ Windows (PowerShell):
 irm https://harnsy.dev/install.ps1 | iex
 ```
 
-The installer shows every change to your settings files and asks before each one. `harnsy uninstall` removes what the installer added and keeps your data. To upgrade, run the same command again.
+The installer command shows every change to your settings files and asks before each one. `harnsy uninstall` removes what the installer added and keeps your data. To update, press “Update” in harnsy.
 
-You need at least one harness installed and signed in: Claude Code, Codex or OpenCode. To have harnsy open agents for you, you need tmux on Linux and macOS, or on Windows 10 version 1809 and later harnsy's own terminal host (0.8.0 and later). Without a terminal, messages, teams and the dashboard still work. Install and your first team, step by step: [Getting started](https://harnsy.dev/getting-started).
+You need at least one of these installed and signed in: Claude Code, Codex, OpenCode, Pi or Google Antigravity. If you have none, harnsy offers to install one. Your first team, step by step: [Getting started](https://harnsy.dev/getting-started).
 
 ## harnsy and harnsy Max
 
-harnsy is free for one organization, two projects and one computer, with no limit on agents. A harnsy Max key turns on, in the same build:
+harnsy is free for one organization, two projects and one computer, with no limit on agents. It includes tasks, the Vault, backups and one installed pack. A harnsy Max key turns on, in the same build:
 
 - more projects and organizations, as your key allows;
 - other machines joined as one team: a local agent asks an agent on a server for a report. Messages go over harnsy's bus, not over ssh;
 - several Claude, Codex and OpenCode subscriptions as connections, with each agent started on the one you pick;
-- Usage: the limits of each subscription and your spend by project, team, role or agent.
+- Usage: the limits of each subscription and your spend by project, team, role or agent;
+- any number of installed packs;
+- the brand book, and links your client answers from;
+- your dashboard on your phone, with a notification when an agent waits for you;
+- a browser for your agents, and an Inbox for your mail.
 
 Feature by feature: [harnsy.dev/features](https://harnsy.dev/features).
 
@@ -75,16 +93,15 @@ All guides: [harnsy.dev/guides](https://harnsy.dev/guides).
 
 ## What harnsy is not
 
-- Not a new harness or agent runtime. It uses Claude Code, Codex and OpenCode as they are, with their own permissions.
-- Not a model API wrapper. It does not run models and sends no prompts of its own.
+- Not a new harness or agent runtime. It uses Claude Code, Codex, OpenCode, Pi and Google Antigravity as they are.
+- Not a model API wrapper. It does not run models.
 - You stay the one who sets direction and accepts results. harnsy brings the questions to you.
-- No long-term memory of its own: continuity comes from roles and handover notes.
 
 ## What's here
 
 This repository holds the releases of harnsy.
 
-- [Releases](https://github.com/harnesy/app/releases): archives for Linux, macOS and Windows (amd64 and arm64) with `SHA256SUMS`. The installers above download the latest release and check it against those checksums.
+- [Releases](https://github.com/harnesy/app/releases): installers for Windows and Mac, and archives for Linux, macOS and Windows (amd64 and arm64), with signed checksums.
 - [What's new](https://harnsy.dev/whats-new): what each release changed.
 - [Discussions](https://github.com/harnesy/app/discussions): questions, ideas, what you built.
 - The source code is not published here.
