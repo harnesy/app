@@ -10,6 +10,8 @@ Your harnesses, settings, skills and subscriptions stay as they are. harnsy runs
 
 → **[harnsy.dev](https://harnsy.dev/)** · **[Get started](https://harnsy.dev/getting-started)** · **[Guides](https://harnsy.dev/guides)**
 
+[![harnsy: your own AI team, one goal in, finished work back](.github/watch-it-work.jpg)](https://youtu.be/x_fgNYm_mAw)
+
 ▶ [Watch harnsy in 55 seconds](https://youtu.be/x_fgNYm_mAw)
 
 ## New in 0.12
